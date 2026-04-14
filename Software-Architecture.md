@@ -1,5 +1,3 @@
-# Software Architecture
-
 The system is modular and split into multiple `.cpp` files.
 
 ## Core Files
