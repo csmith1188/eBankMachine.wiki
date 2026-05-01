@@ -17,25 +17,25 @@ The debug site is used to:
 
 ```mermaid
 flowchart TD
-    A[ESP32 WiFi Connected] --> B[Web Server Starts]
-    B --> C[/serverIndex OTA Upload]
-    B --> D[/debug Debug Dashboard]
+    A["ESP32 WiFi Connected"] --> B["Web Server Starts"]
+    B --> C["OTA Upload Page"]
+    B --> D["Debug Dashboard"]
 
-    D --> E[Live Status Badges]
-    D --> F[Live Log]
-    D --> G[Machine Controls]
-    D --> H[Testing Mode Controls]
+    D --> E["Live Status Badges"]
+    D --> F["Live Log"]
+    D --> G["Machine Controls"]
+    D --> H["Testing Mode Controls"]
 
-    G --> I[Drop 1]
-    G --> J[Drop All]
-    G --> K[Servo Up]
-    G --> L[IR Scan]
-    G --> M[NFC ID Scan]
+    G --> I["Drop 1"]
+    G --> J["Drop All"]
+    G --> K["Servo Up"]
+    G --> L["IR Scan"]
+    G --> M["NFC ID Scan"]
 
-    H --> N[Keypad Live]
-    H --> O[IR Live]
-    H --> P[Limit Live]
-    H --> Q[I2C Scan]
+    H --> N["Keypad Live"]
+    H --> O["IR Live"]
+    H --> P["Limit Live"]
+    H --> Q["I2C Scan"]
 ```
 
 ---
