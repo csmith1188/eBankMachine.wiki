@@ -1,4 +1,3 @@
-# 👥 Student → Student Transfer
 
 The student transfer flow lets one user send **digipogs** directly to another user.
 
