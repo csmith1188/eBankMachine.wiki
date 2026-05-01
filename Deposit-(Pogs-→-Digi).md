@@ -1,19 +1,22 @@
-## Flow
-1. Enter ID
-2. Confirm ID (API lookup)
-3. Scan pogs using IR beam
-4. Press # to finish
-5. Send deposit to API
+# 📥 Deposit Flow (Pogs → Digi)
 
-## Conversion
-- DIGIPOGS_PER_POG_DEPOSIT :contentReference[oaicite:1]{index=1}
+The deposit flow lets a user insert physical **pogs** into the machine and receive **digipogs** through the Formbar API.
 
-## IR Detection
-- Uses analog threshold
-- Beam break must be within strict timing range
+The machine counts physical pogs using the **deposit IR sensor**, then sends a digital transfer from the kiosk account to the selected user.
 
-## Anti-Tamper
-If beam timing is abnormal:
-- Cancels deposit
-- Resets system
-- Returns to menu :contentReference[oaicite:2]{index=2}
+---
+
+## 🧠 Simple Summary
+
+```mermaid
+flowchart TD
+    A[User selects Deposit] --> B[Enter ID or scan NFC]
+    B --> C[Validate ID with Formbar API]
+    C -->|Valid| D[Confirm user]
+    C -->|Invalid| E[Show error and retry]
+    D --> F[Insert pogs]
+    F --> G[IR sensor counts valid pogs]
+    G --> H[Press # when done]
+    H --> I[Send digipogs to user]
+    I -->|Success| J[Show Deposit OK]
+    I -->|Fail| K[Show Deposit FAIL]
