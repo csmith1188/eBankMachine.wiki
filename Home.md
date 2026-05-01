@@ -177,7 +177,7 @@ flowchart TD
 --- 
 
 ## ⚠️ Important Notes
-The machine should never drop pogs unless the API transfer succeeds.
-NFC is only used on safe entry screens so it does not interfere with deposit/drop IR timing.
-Debug drops must not create refunds.
-Limit switch recovery should stop motion and reset safely.
+- The machine should never drop pogs unless the API transfer succeeds.
+- NFC is only used on safe entry screens so it does not interfere with deposit/drop IR timing.
+- Debug drops must not create refunds.
+- Limit switch recovery should stop motion and reset safely.
