@@ -1,4 +1,3 @@
-# 🧠 Software Architecture
 
 The eBank Machine firmware is organized as a modular ESP32 project. Each major feature is separated into its own `.cpp` file, while shared constants, globals, enums, and function declarations are kept in `eBankMachine.h`.
 
