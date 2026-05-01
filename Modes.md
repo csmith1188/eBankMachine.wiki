@@ -1,4 +1,3 @@
-# 🎛️ Modes
 
 The eBank Machine runs as a state-based system. Only one major mode is active at a time.
 
