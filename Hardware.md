@@ -429,7 +429,7 @@ Recommended tests:
 
 ### Keypad Ghosting
 
-The keypad has had issues where pressing **4** sometimes registers as **1** or **4**.
+The keypad has had issues where pressing one button sometimes registers as that button and another(like 1 and 2 going back and forth while pressing 1).
 
 Likely causes:
 
