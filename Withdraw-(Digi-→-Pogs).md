@@ -1,4 +1,3 @@
-# 📤 Withdraw Flow (Digi → Pogs)
 
 The withdraw flow lets a user spend **digipogs** and receive physical **pogs** from the machine.
 
