@@ -1,4 +1,3 @@
-# 🔌 Hardware
 
 The eBank Machine hardware is built around an **ESP32** controller. It connects the user interface, NFC reader, IR sensors, servo dropper, and safety switch into one physical kiosk system.
 
