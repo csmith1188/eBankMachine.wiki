@@ -1,4 +1,3 @@
-# 📡 NFC System
 
 The NFC system lets the eBank Machine use physical NFC cards for faster user input.
 
