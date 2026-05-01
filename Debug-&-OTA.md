@@ -1,4 +1,3 @@
-# 🧪 Debug & OTA
 
 The eBank Machine includes a web-based debug and OTA system hosted directly by the ESP32.
 
