@@ -755,6 +755,91 @@ Before relying on the debug page:
 
 ---
 
+---
+
+## 🔓 Debug Page Protection Warning
+
+The `/debug` page currently has **no real authentication protection**.
+
+The root page (`/`) has a simple login screen, but the debug dashboard itself can be opened directly if someone knows the URL:
+
+```txt
+/debug
+```
+
+That means anyone on the same network who finds the ESP32 IP address could potentially access the debug controls.
+
+This matters because `/debug` can control real hardware actions, including:
+
+- clearing logs
+- moving the servo
+- dropping pogs
+- resetting inventory
+- running IR scans
+- scanning NFC cards
+- rebooting the ESP32
+
+---
+
+## ⚠️ Current Security Risk
+
+The debug page should be treated as a trusted-network-only tool.
+
+Current risk:
+
+| Risk | Impact |
+|---|---|
+| No `/debug` login check | Anyone on the same network may open it |
+| Servo controls exposed | Someone could move the mechanism |
+| Drop controls exposed | Someone could trigger test drops |
+| Reboot exposed | Someone could restart the machine |
+| Debug logs exposed | Someone could view machine/API behavior |
+
+The OTA upload still requires the OTA password, but the debug controls themselves are not protected.
+
+---
+
+## 🔒 Recommended Fix Later
+
+A future version should add protection to `/debug` and debug POST routes.
+
+Recommended options:
+
+| Option | Notes |
+|---|---|
+| Basic HTTP auth | Simple username/password gate for debug pages |
+| Shared debug password | Require password before showing controls |
+| Route-level auth check | Protect every `/debug/*` and `/test/*` route |
+| Disable debug in production | Compile-time or config flag |
+| Local-only access | Only allow debug from trusted network/IP |
+
+At minimum, every route that can move hardware or reboot the ESP32 should require authentication.
+
+Protected routes should include:
+
+```txt
+/debug
+/debug/clear
+/debug/up10
+/debug/drop1
+/debug/resetinventory
+/debug/dropall
+/debug/irscan10
+/debug/nfcid10
+/reboot
+/test/enter
+/test/exit
+/test/i2cscan
+/test/keypad
+/test/ir
+/test/limit
+/test/servo/up2
+/test/servo/down2
+```
+
+Until this is fixed, only connect the machine to a trusted WiFi network.
+---
+
 ## 🧾 Code References
 
 | File | Purpose |
