@@ -1,4 +1,3 @@
-# 📥 Deposit Flow (Pogs → Digi)
 
 The deposit flow lets a user insert physical **pogs** into the machine and receive **digipogs** through the Formbar API.
 
