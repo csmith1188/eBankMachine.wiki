@@ -7,7 +7,6 @@
 eBankMachine.ino.partitions.bin
 </code></pre><p>The correct firmware file is the one without <code inline="">.bootloader</code> or <code inline="">.partitions</code> in its name.</p><h2>6. Open the eBank Machine OTA Interface</h2><p>The OTA interface is hosted by the physical eBank Machine.</p><p>Open:</p><pre><code class="language-text">http://digipog-kiosk.local/serverIndex
 </code></pre><p>This webpage is connected directly to the physical eBank Machine and provides the firmware update interface.</p><p>The eBank Machine must be connected to the network and reachable from the computer running the browser.</p><h2>7. Enter the OTA Password</h2><p>The OTA password is stored in:</p><pre><code class="language-text">config.cpp
-</code></pre><p>The password is:</p><pre><code class="language-text">E_banks
 </code></pre><p>Enter the password on the OTA page when prompted.</p><h2>8. Upload the Firmware</h2><p>In the OTA interface, select:</p><pre><code class="language-text">eBankMachine.ino.bin
 </code></pre><p>from the compiled output folder.</p><p>Make sure you are uploading the main firmware <code inline="">.bin</code> file and <strong>not</strong> the bootloader or partitions file.</p><p>Start the firmware update from the OTA webpage and wait for the upload and update process to complete.</p><p>Do not disconnect or power off the eBank Machine while the firmware is being updated.</p>
 </code></pre></body></html><!--EndFragment-->
